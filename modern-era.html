@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Explore modern console and PC gaming, cross-platform play, handheld devices, and the future of gaming.">
+        <meta name="theme-color" content="#f4f2ed">
+        <title>The Modern Era | GAME/ARCHIVE</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer>
+        </script>
+    </head>
+    <body id="top">
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="index.html">GAME<span>/</span>ARCHIVE</a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+
+                <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+                    <ul>
+                        <li>
+                            <a href="index.html">The Beginning</a>
+                        </li>
+                        <li>
+                            <a href="console-revolution.html">Console Revolution</a>
+                        </li>
+                        <li>
+                            <a href="pc-gaming.html">Rise of PC Gaming</a>
+                        </li>
+                        <li>
+                            <a href="modern-era.html" aria-current="page">Modern Era</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main">
+            <div class="wrap">
+
+                <header class="page-intro">
+                    <p class="eyebrow">Chapter 04 · 2010s–Today</p>
+                    <h1>The Modern Era.</h1>
+                    <p class="dek">Today, gaming is less defined by a single machine. Consoles, desktop PCs, handheld computers, subscriptions, and cloud services overlap in a connected ecosystem.</p>
+                </header>
+                <figure>
+                    <img src="Steam-Deck.png" alt="Modern handheld PC gaming device">
+                    <figcaption class="caption">Handheld PCs bring elements of desktop gaming into a portable format.</figcaption>
+                </figure>
+                <div class="content-grid">
+
+                    <article class="content">
+                        <p class="eyebrow">Platforms converge</p>
+                        <p>Modern gaming is built around connected accounts, digital libraries, regular updates, and communities that can span multiple devices. The boundaries between console and PC have become more fluid, even as each platform keeps its own strengths and design priorities.</p>
+                        <h2>Console and PC: different strengths</h2>
+                        <p>Consoles offer a standardized hardware target and a streamlined living-room experience. PCs provide a wide range of configurations, upgrade paths, input options, and performance settings. Neither approach is universally better; the right platform depends on the player's priorities.</p>
+                        <div class="table-wrap">
+                            <table>
+                                <caption>Console and PC gaming: a practical comparison</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Category</th>
+                                        <th scope="col">Console</th>
+                                        <th scope="col">PC</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Hardware</th>
+                                        <td>Fixed specifications within a generation</td>
+                                        <td>Wide range of configurable parts</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Upgrades</th>
+                                        <td>Usually limited to storage and accessories</td>
+                                        <td>Many components can be upgraded</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Controls</th>
+                                        <td>Controller-first experience</td>
+                                        <td>Keyboard, mouse, controller, and other inputs</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Setup</th>
+                                        <td>Designed for straightforward setup</td>
+                                        <td>More choices and configuration</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Game access</th>
+                                        <td>Console storefronts and physical releases</td>
+                                        <td>Multiple digital storefronts and physical options</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <h2>Handheld and cloud gaming</h2>
+                        <p>Portable PC devices bring large game libraries into a handheld form. Cloud gaming aims to stream games from remote hardware, making the local device less responsible for rendering. Both approaches offer new ways to access games, though performance depends on device capability, network quality, and service availability.</p>
+                        <h2>What comes next?</h2>
+                        <p>Gaming will continue to change as graphics technology, accessibility features, distribution models, and player communities evolve. The most important constant is the medium's ability to adapt to new tools while creating shared experiences.</p>
+
+                        <section class="section" id="feedback">
+                            <p class="eyebrow">Join the archive</p>
+                            <h2>Share your gaming history.</h2>
+                            <p>What was the first system you played on?</p>
+                            <div class="form-card">
+
+                                <form id="history-form">
+                                    <div class="form-grid">
+                                        <div class="field">
+                                            <label for="visitor-name">Name</label>
+                                            <input id="visitor-name" name="visitor-name" autocomplete="name" required minlength="2">
+                                            <p class="form-help">Enter at least two characters.</p>
+                                        </div>
+                                        <div class="field">
+                                            <label for="first-system">First gaming system</label>
+                                            <select id="first-system" name="first-system" required>
+                                                <option value="">Choose one</option>
+                                                <option>Arcade</option>
+                                                <option>Atari or early home console</option>
+                                                <option>Nintendo or Sega console</option>
+                                                <option>PlayStation or Xbox</option>
+                                                <option>PC</option>
+                                                <option>Handheld system</option>
+                                                <option>Other / not sure</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="field">
+                                        <label for="memory">A gaming memory</label>
+                                        <textarea id="memory" name="memory" required minlength="10" aria-describedby="memory-help">
+                                        </textarea>
+                                        <p class="form-help" id="memory-help">Share at least 10 characters. Do not include private information.</p>
+                                    </div>
+                                    <button class="button" type="submit">Submit response</button>
+                                    <p id="form-status" class="form-status" aria-live="polite">
+                                    </p>
+                                </form>
+                            </div>
+                        </section>
+                    </article>
+                        <aside class="sidebar">
+                            <h2>In this chapter</h2>
+                                <a href="#main">Console vs. PC</a>
+                                <a href="#feedback">Share your history</a>
+                                <a href="index.html">Return to the beginning</a>
+                        </aside>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="wrap footer-inner">
+               <p><strong>GAME/ARCHIVE</strong><br><br>Student Capstone Project | 2026</p>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a class="back-top" href="#top">Back to top ↑</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

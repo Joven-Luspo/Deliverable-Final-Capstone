@@ -1,0 +1,13 @@
+<svg viewBox="0 0 900 250" role="img" aria-labelledby="timeline-title timeline-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="timeline-title">Four eras in video game history</title>
+<desc id="timeline-desc">A horizontal timeline showing home consoles, the 3D console era, the rise of PC gaming, and modern gaming.</desc>
+<line x1="70" y1="105" x2="830" y2="105" stroke="#171717" stroke-width="2"/>
+<g fill="#55758a" stroke="#f4f2ed" stroke-width="5">
+<circle cx="90" cy="105" r="11"/><circle cx="325" cy="105" r="11"/><circle cx="565" cy="105" r="11"/><circle cx="810" cy="105" r="11"/>
+</g>
+<g fill="#171717" font-family="Arial,sans-serif">
+<text x="70" y="65" font-size="15" font-weight="700">1970s–80s</text><text x="70" y="145" font-size="17">Home consoles</text><text x="70" y="169" font-size="12" fill="#77746e">Gaming enters the living room</text>
+<text x="285" y="65" font-size="15" font-weight="700">1990s–2000s</text><text x="285" y="145" font-size="17">3D revolution</text><text x="285" y="169" font-size="12" fill="#77746e">A new dimension of play</text>
+<text x="525" y="65" font-size="15" font-weight="700">1990s–2010s</text><text x="525" y="145" font-size="17">PC expansion</text><text x="525" y="169" font-size="12" fill="#77746e">Power, mods, and online play</text>
+<text x="750" y="65" font-size="15" font-weight="700">2010s–Today</text><text x="750" y="145" font-size="17">Connected era</text><text x="750" y="169" font-size="12" fill="#77746e">Platforms converge</text>
+</g></svg>
